@@ -1,0 +1,261 @@
+@media (max-width:768px){
+
+.hero-1-h,
+.hero-2-h{
+    font-size:30px;
+}
+
+.hero-1-p,
+.hero-2-p{
+    font-size:16px;
+    max-width:90%;
+}
+
+.hero-btn,
+.hero-btn-2{
+    font-size:15px;
+    padding:18px 22px;
+}
+}
+
+@media (max-width:480px){
+
+.hero-1,
+.hero-2{
+    height:40vh;
+}
+
+.hero-1-h,
+.hero-2-h{
+    font-size:24px;
+}
+
+.hero-1-p,
+.hero-2-p{
+    font-size:14px;
+    line-height:1.5;
+}
+
+.hero-btn,
+.hero-btn-2{
+    font-size:14px;
+    padding:8px 18px;
+}
+
+.hero-1-h::after,
+.hero-2-h::after{
+    width:150px;
+}
+
+}
+
+/* Article -Section card */
+
+@media (max-width:768px){
+
+
+.card-1,
+.card-2,
+.card-3{
+    flex-direction:column;   /* stack icon + text */
+    text-align:center;
+    padding:25px 20px;
+}
+
+.card-1-img{
+    flex:none;
+    margin-bottom:10px;
+}
+
+.card-1-cont p,
+.card-2-cont p,
+.card-3-cont p{
+    max-width:100%;
+    text-align:center;
+}
+
+}
+
+@media (max-width:480px){
+
+.cards{
+    margin-top:-40%;   /* reduce space */
+    margin-bottom:20px;
+}
+
+.card-1,
+.card-2,
+.card-3{
+    min-height:auto;
+    padding:20px 15px;
+    gap:10px;
+}
+
+.card-1-cont h4,
+.card-2-cont h4,
+.card-3-cont h4{
+    font-size:18px;
+}
+
+.card-1-cont p,
+.card-2-cont p,
+.card-3-cont p{
+    font-size:14px;
+    line-height:1.5;
+}
+
+.card-1-img img{
+    width:50px;
+}
+
+}
+
+/* about-section */
+
+@media (max-width:768px){
+
+    .abt{
+        padding:40px 15px;
+    }
+
+    .abt-cont{
+        padding:20px 0;
+    }
+
+}
+
+@media (max-width:480px){
+
+    .abt .row{
+        flex-direction:column;
+    }
+
+    .abt .col-5,
+    .abt .col-7{
+        width:100%;
+        max-width:100%;
+    }
+
+    .abt img{
+        margin-bottom:20px;
+    }
+
+    .abt-cont-h2{
+        font-size:24px;
+    }
+
+    .abt-cont p{
+        font-size:15px;
+    }
+
+}
+
+/* service sections */
+
+/* ---------- Mobile (768px and below) ---------- */
+
+@media (max-width:768px){
+
+.serv{
+    padding:60px 20px;
+}
+
+.serv-container{
+    flex-direction:column;
+    align-items:center;
+    gap:30px;
+}
+
+.service-card{
+    width:90%;
+}
+
+.serv-desc{
+    text-align:center;
+}
+
+.serv-h2{
+    text-align:center;
+}
+
+.serv-h2::after{
+    margin:10px auto;
+}
+
+}
+
+
+/* ---------- Small Mobile (480px and below) ---------- */
+
+@media (max-width:480px){
+
+.icon-circle{
+    width:70px;
+    height:70px;
+}
+
+.icon-circle i{
+    font-size:30px;
+}
+
+.service-card h3{
+    font-size:18px;
+}
+
+.service-card p{
+    font-size:14px;
+}
+
+}
+
+/* Mobile Responsive (768px) */
+/* ============================= */
+
+@media (max-width:768px){
+
+.contact{
+padding:40px 15px;
+}
+
+.contact-h2{
+font-size:26px;
+}
+
+.contact-info h3{
+font-size:20px;
+}
+
+.contact-info p{
+font-size:15px;
+}
+
+.contact-form input,
+.contact-form textarea{
+font-size:14px;
+padding:10px;
+}
+
+.contact-form button{
+padding:10px;
+}
+
+}
+
+/* Small Mobile (480px) */
+
+@media (max-width:480px){
+
+.contact-h2{
+font-size:22px;
+}
+
+.contact-info h3{
+font-size:18px;
+}
+
+.contact-info p{
+font-size:14px;
+line-height:1.5;
+}
+
+}

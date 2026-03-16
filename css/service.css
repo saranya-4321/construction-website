@@ -1,0 +1,162 @@
+body{
+font-family:Arial, Helvetica, sans-serif;
+margin:0;
+padding:0;
+color:#333;
+}
+
+/* Hero Section */
+
+.service-hero{
+background:#0A1F3A;
+color:white;
+text-align:center;
+padding:80px 20px;
+}
+
+.service-hero h1{
+font-weight: 700;
+margin-bottom:15px;
+color: #2DAA6F;
+}
+
+.service-hero p{
+max-width:700px;
+margin:auto;
+line-height:1.6;
+}
+
+
+/* Services */
+
+.services{
+padding:60px 20px;
+background:#f5f5f5;
+}
+
+.services-container{
+max-width:1200px;
+margin:auto;
+display:flex;
+flex-wrap:wrap;
+gap:30px;
+justify-content:center;
+}
+
+.service-card{
+background:white;
+width:275px;
+border-radius:8px;
+box-shadow:0 4px 10px rgba(0,0,0,0.1);
+overflow:hidden;
+transition:0.3s;
+padding: 0;
+}
+
+.service-card:hover{
+transform:translateY(-5px);
+}
+
+.service-card img{
+width:100%;
+height:200px;
+object-fit:cover;
+}
+
+.service-card h3{
+padding:15px 15px 5px;
+color:#0A1F3A;
+}
+
+.service-card p{
+padding:0 15px 20px;
+font-size:14px;
+line-height:1.6;
+text-align: justify;
+}
+
+
+/* Stats */
+
+.stats{
+background:#2DAA6F;
+color:white;
+padding:10px 10px;
+}
+
+.stats-grid{
+display:flex;
+justify-content:space-around;
+flex-wrap:wrap;
+}
+
+.stat{
+text-align:center;
+margin:20px;
+}
+
+.stat h2{
+font-size:40px;
+margin-bottom:5px;
+}
+
+/* Additional Services Section */
+
+.service-types{
+padding:80px 20px;
+background:#f8f8f8;
+margin-bottom: 10px;
+}
+
+.service-types-container{
+display:flex;
+align-items:center;
+gap:60px;
+flex-wrap:wrap;
+max-width:1200px;
+margin:auto;
+}
+
+/* Image */
+
+.service-types-img{
+flex:1;
+min-width:300px;
+}
+
+.service-types-img img{
+width:100%;
+border-radius:8px;
+}
+
+/* Content */
+
+.service-types-content{
+flex:1;
+min-width:300px;
+}
+
+.service-types-content h2{
+font-size:32px;
+margin-bottom:25px;
+color:#0A1F3A;
+}
+
+/* Service Item */
+
+.service-item{
+margin-bottom:20px;
+border-left:4px solid #2DAA6F;
+padding-left:15px;
+}
+
+.service-item h4{
+margin-bottom:5px;
+color:#0A1F3A;
+}
+
+.service-item p{
+font-size:14px;
+line-height:1.6;
+color:#555;
+}
